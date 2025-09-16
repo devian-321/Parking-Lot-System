@@ -22,11 +22,8 @@
 
 
 
-## System Architecture -
-Needs to be drawn
-
-## Data Models - 
-Needs to be written
+## Low Level Design -
+- [parkingLot](./parkingLot.md)
 
 ## Who do i talk to - 
 Project contributor - Anshuman Tiwari (<tiwri35@gmail.com>)
