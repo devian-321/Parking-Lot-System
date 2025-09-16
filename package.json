@@ -1,0 +1,21 @@
+{
+  "name": "parking-lot-system",
+  "version": "1.1.0",
+  "description": "This project is to design a parking lot system in js.",
+  "homepage": "https://github.com/devian-321/Parking-Lot-System#readme",
+  "bugs": {
+    "url": "https://github.com/devian-321/Parking-Lot-System/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devian-321/Parking-Lot-System.git"
+  },
+  "license": "ISC",
+  "author": "Anshuman Tiwari",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests specified\" && exit 0",
+    "dev": "node main.ts"
+  }
+}
